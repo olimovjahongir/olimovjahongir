@@ -87,4 +87,13 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/olimovjahongir/olimovjahongir/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/olimovjahongir/olimovjahongir/output/github-snake.svg">
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/olimovjahongir/olimovjahongir/output/github-snake.svg">
+</picture>
+
  
